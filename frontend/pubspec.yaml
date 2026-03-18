@@ -1,0 +1,12 @@
+name: frontend
+description: Student Visual App
+
+environment:
+  sdk: '^3.11.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
